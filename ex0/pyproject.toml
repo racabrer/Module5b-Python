@@ -1,0 +1,12 @@
+[project]
+name = "alchemist-lab"
+version = "0.1.0"
+description = "Sealed laboratory: virtual environment and dependency checks"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+]
+
+[tool.poetry]
+package-mode = false
